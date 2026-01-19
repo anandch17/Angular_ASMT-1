@@ -1,0 +1,39 @@
+#welcome {
+  position: relative;           
+  min-height: 100vh;
+  background-color: rgb(225, 197, 225);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding-top: 20px; 
+  padding-left: 260px;          
+}
+
+
+.corner-gif {
+  position: absolute;
+  left: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  height: 420px;
+  opacity: 0.15;                
+  pointer-events: none;         
+}
+
+
+.welcome-text h1 {
+  font-size: 64px;
+  line-height: 1.1;
+  margin: 0;
+  text-align: center;
+  color: #111;
+}
+
+.welcome-text span {
+  font-style: italic;
+  font-weight: 600;
+}
+

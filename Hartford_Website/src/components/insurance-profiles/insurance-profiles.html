@@ -1,0 +1,13 @@
+<div class="profiles">
+  <label class="card" *ngFor="let item of profiles">
+    <img [src]="item.img" alt="{{ item.name }}">
+    <h3>{{ item.name }}</h3>
+
+    <input
+      type="radio"
+      name="insurance"
+      [value]="item.name"
+    />
+    <span class="radio"></span>
+  </label>
+</div>

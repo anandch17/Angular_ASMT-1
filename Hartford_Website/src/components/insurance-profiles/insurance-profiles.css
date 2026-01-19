@@ -1,0 +1,72 @@
+.profiles {
+  display: flex;
+  gap: 20px;
+
+  justify-content: center;
+    background-color: rgb(225, 197, 225);
+
+}
+
+
+.card {
+  width: 200px;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+  position: relative; 
+  cursor: pointer;
+}
+
+
+.card img {
+  width: 60px;
+  margin-bottom: 10px;
+}
+
+
+.card input[type="radio"] {
+  display: none;
+}
+
+
+.card .radio {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+margin-top: 10px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid #aaa;
+  background: white;
+}
+
+
+.card input[type="radio"]:checked + .radio {
+  border-color: purple;
+  background: purple;
+}
+
+.card input[type="radio"]:checked ~ img,
+.card input[type="radio"]:checked ~ h3 {
+  color: purple;
+}
+
+.card input[type="radio"]:checked ~ .radio::after {
+  content: '';
+  display: block;
+  width: 6px;
+  height: 6px;
+  margin: 3px auto;
+  background: white;
+  border-radius: 50%;
+}
+
+.card:has(input[type="radio"]:checked) {
+  border: 2px solid purple;
+  box-shadow: 0 6px 16px rgba(128, 0, 128, 0.25);
+}

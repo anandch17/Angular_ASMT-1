@@ -1,0 +1,17 @@
+#description {
+  background-color: rgb(222, 192, 222);
+  height: 200px;
+  padding-top: 104px;   
+}
+h1{
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 40px;
+    text-align: center;
+    margin-top: 70px;
+}
+h4{
+    font-size: 20px;
+    text-align: center;
+    font-style: italic;
+
+}

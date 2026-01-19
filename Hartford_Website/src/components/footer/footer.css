@@ -1,0 +1,130 @@
+.footer {
+  background: #faf6f3;
+  padding: 60px 80px 30px;
+  font-size: 14px;
+}
+
+
+.footer-top {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.footer-col h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col li {
+  margin-bottom: 8px;
+  color: #333;
+  cursor: pointer;
+}
+
+
+.footer-login p {
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.footer-login button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  background: purple;
+  color: white;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.footer-login .secondary {
+  background: #7a1b7a;
+}
+
+hr {
+  margin: 40px 0 20px;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+
+
+.footer-bottom-bar {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+
+  padding: 20px 80px;
+  background: #faf6f3;
+  font-size: 12px;
+}
+
+
+.footer-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.footer-left img {
+  height: 70px;
+}
+
+
+.footer-center {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  white-space: nowrap;
+}
+
+.footer-center a {
+  color: #333;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+
+.social {
+  display: flex;
+  gap: 10px;
+}
+
+.social img {
+  height: 30px;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.social img:hover {
+  opacity: 0.7;
+  transform: scale(1.1);
+}
+
+
+.footer-copy {
+  font-size: 12px;
+  color: #666;
+}
+
